@@ -1,0 +1,12 @@
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\DATALAYER\bin\Debug\DATALAYER.dll.config
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\DATALAYER\bin\Debug\DATALAYER.dll
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\DATALAYER\bin\Debug\DATALAYER.pdb
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\DATALAYER\bin\Debug\EntityFramework.dll
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\DATALAYER\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\DATALAYER\bin\Debug\EntityFramework.xml
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\DATALAYER\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\DATALAYER\obj\Debug\DATALAYER.csproj.AssemblyReference.cache
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\DATALAYER\obj\Debug\DATALAYER.csproj.CoreCompileInputs.cache
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\DATALAYER\obj\Debug\DATALAYER.csproj.Up2Date
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\DATALAYER\obj\Debug\DATALAYER.dll
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\DATALAYER\obj\Debug\DATALAYER.pdb

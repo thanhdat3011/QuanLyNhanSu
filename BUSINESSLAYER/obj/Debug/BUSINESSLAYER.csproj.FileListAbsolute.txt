@@ -1,0 +1,15 @@
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\BUSINESSLAYER\bin\Debug\BUSINESSLAYER.dll.config
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\BUSINESSLAYER\bin\Debug\BUSINESSLAYER.dll
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\BUSINESSLAYER\bin\Debug\BUSINESSLAYER.pdb
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\BUSINESSLAYER\bin\Debug\DATALAYER.dll
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\BUSINESSLAYER\bin\Debug\EntityFramework.dll
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\BUSINESSLAYER\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\BUSINESSLAYER\bin\Debug\DATALAYER.pdb
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\BUSINESSLAYER\bin\Debug\DATALAYER.dll.config
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\BUSINESSLAYER\bin\Debug\EntityFramework.xml
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\BUSINESSLAYER\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\BUSINESSLAYER\obj\Debug\BUSINESSLAYER.csproj.AssemblyReference.cache
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\BUSINESSLAYER\obj\Debug\BUSINESSLAYER.csproj.CoreCompileInputs.cache
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\BUSINESSLAYER\obj\Debug\BUSINESS.48382AEA.Up2Date
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\BUSINESSLAYER\obj\Debug\BUSINESSLAYER.dll
+C:\Users\Hi\Documents\qlns\QuanLyNhanSu\BUSINESSLAYER\obj\Debug\BUSINESSLAYER.pdb
